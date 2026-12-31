@@ -1,6 +1,6 @@
 # Pictelle Print Shop
 
-Static storefront copied from local Pictelle preview build /workspace/print-shop-rm74/site/dist/public; Pictelle was not yet deployed on Hetzner.
+Static storefront copied from https://2.29.111.151/shop/print/ (public Hetzner directory /opt/print-shop/public, located from Caddy).
 
 Website: https://mccoyirl147.github.io/pictelle/
 
