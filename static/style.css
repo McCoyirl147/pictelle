@@ -89,6 +89,9 @@ footer a{color:#fff}
 .biz{font-size:.9rem}
 .cancelform{white-space:pre-wrap;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;font-family:inherit}
 .hero>div,.split>*,.grid>*,.product>div{min-width:0}
+@media(max-width:480px){
+ .trust div{flex-direction:column;gap:8px}
+}
 @media(min-width:760px){
  .hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);padding:56px 0 30px}
  .hero h1{font-size:3.3rem}
