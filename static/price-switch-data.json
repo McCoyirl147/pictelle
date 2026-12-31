@@ -1,0 +1,53 @@
+{
+  "cutoff": "2027-02-01T00:05:00+00:00",
+  "replacements": [
+    [
+      "<div class=\"topbar\">🎉 <b>New Year launch price:</b> personalised 2027 calendars <b>£41.99</b> launch price until 31 January, then £46.99</div>",
+      "<div class=\"topbar\">Personalised 2027 photo calendars <b>£46.99</b> · <b>Free UK delivery</b></div>"
+    ],
+    [
+      "<div class=\"promo\"><div><b>New Year launch price</b><br>Personalised 2027 calendars: £41.99 launch price until 31 January 2027; £46.99 from 1 February 2027.</div><code>£41.99</code></div>",
+      "<div class=\"promo\"><div><b>2027 photo calendar</b><br>Personalised 2027 calendars, with free UK delivery.</div><code>£46.99</code></div>"
+    ],
+    [
+      "New Year launch price · £41.99",
+      "Personalised 2027 calendar · £46.99"
+    ],
+    [
+      "£41.99 <small>launch price</small>",
+      "£46.99"
+    ],
+    [
+      "<p class=\"note\">£41.99 launch price until 31 January 2027; £46.99 from 1 February 2027.</p>",
+      "<p class=\"note\">Printed to order from your photos.</p>"
+    ],
+    [
+      "<p class=\"note\">New Year launch price applied automatically until 31 January 2027.</p>",
+      "<p class=\"note\">Free UK delivery included.</p>"
+    ],
+    [
+      "Free UK delivery. Launch price applied automatically until 31 January 2027.",
+      "Free UK delivery included."
+    ],
+    [
+      "Launch price applied automatically.",
+      "Free UK delivery included."
+    ],
+    [
+      "Personalised 2027 Photo Calendars — New Year launch price £41.99 | Pictelle",
+      "Personalised 2027 Photo Calendars — £46.99 | Pictelle"
+    ],
+    [
+      "New Year launch price £41.99 until 31 January.",
+      "£46.99."
+    ],
+    [
+      "https://buy.stripe.com/3cI00bfCOcJqeNadsF8bS2l",
+      "https://buy.stripe.com/dRmaEPeyK8taawU60d8bS17"
+    ],
+    [
+      "£41.99",
+      "£46.99"
+    ]
+  ]
+}
