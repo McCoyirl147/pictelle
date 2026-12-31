@@ -88,7 +88,7 @@ footer a{color:#fff}
  .hero{grid-template-columns:1.1fr .9fr;padding:56px 0 30px}
  .hero h1{font-size:3.3rem}
  .grid{grid-template-columns:repeat(4,1fr);gap:18px}
- .trust{grid-template-columns:repeat(4,1fr)}
+ .trust{grid-template-columns:repeat(2,1fr)}
  .split{grid-template-columns:1fr 1fr}
  .product{grid-template-columns:1fr 1fr;align-items:start}
  .slots{grid-template-columns:repeat(4,1fr)}
